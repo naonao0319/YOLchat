@@ -1,0 +1,19 @@
+name: YOLchat
+version: 1.23
+main: com.github.yolchat.YOLchat
+api-version: 1.21
+description: ローマ字を日本語にするplugin
+authors: [naonao]
+softdepend: [mcMMO]
+commands:
+  yolchat:
+    description: Main command for YOLchat
+    usage: /yolchat <subcommand>
+    aliases: [yc]
+permissions:
+  yolchat.use:
+    description: Allows use of transliteration
+    default: true
+  yolchat.reload:
+    description: Allows reloading the configuration
+    default: op

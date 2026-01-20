@@ -1,0 +1,80 @@
+# YOLchat Configuration v1.19
+#
+
+# -------------------- General Settings --------------------
+# 全般設定
+
+# デフォルトチャンネル
+default-channel: global
+
+# チャンネル設定
+# LunaChatライクなチャンネル機能
+channels:
+  global:
+    name: "Global"
+    # フォーマット
+    # %player% : プレイヤー名
+    # %msg%    : メッセージ内容（日本語化設定に基づいて整形済み）
+    # %original% : 原文
+    # %converted% : 変換後の文
+    format: "&r<%player%> %msg%"
+    range: -1 # -1: 全体送信
+
+# -------------------- Japanize Settings --------------------
+# 日本語化設定
+
+japanize:
+  # 変換機能をデフォルトで有効にするかどうか
+  # true: 有効, false: 無効
+  default-enabled: true
+  
+  # 変換を行わないマーカー
+  # この文字で始まるメッセージは変換されません（マーカーは削除されて送信されます）
+  none-japanize-marker: '!'
+  
+  # 表示行数 (1 または 2)
+  # 1: 1行で表示 (例: <User> こんにちは (konnichiwa))
+  # 2: 2行で表示 (例: <User> konnichiwa \n [JP] こんにちは)
+  display-lines: 1
+  
+  # 1行表示時のフォーマット
+  # 以下の変数が使用可能です:
+  # %msg%      : 元のメッセージ
+  # %japanize% : 変換後のメッセージ
+  # 色コード (&) も使用可能です。
+  line1-format: '%msg% &e(%japanize%)'
+  
+  # 2行表示時のフォーマット (2行目)
+  line2-format: '§6[JP] %japanize%'
+
+# -------------------- Dictionary Settings --------------------
+# 辞書設定
+# 特定のローマ字入力を固定の日本語に変換します。
+# 辞書による置換はGoogle変換の前に適用されます。
+
+dictionary:
+  # 有効にするかどうか
+  enabled: true
+  # 辞書リスト
+  # "ローマ字": "変換後"
+  list:
+    w: "笑"
+    ktkr: "キタコレ"
+    kusa: "草"
+    yol: "YOL"
+
+# -------------------- NG Word Settings --------------------
+# NGワード設定
+
+ngword:
+  # NGワードのリスト
+  # ここに設定された単語はマスクされます
+  list:
+    - 'ngword1'
+    - 'ngword2'
+    
+  # NGワードの置換文字
+  replace-char: '*'
+
+# -------------------- Other Settings --------------------
+# その他
